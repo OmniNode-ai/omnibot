@@ -25,3 +25,5 @@ allowed_top_level:
   - ".public-repo-hygiene-suppressions.yaml"
   - ".public-repo-hygiene.yaml"
   - "arduino"
+  # The draft-rule test (OMN-26815) lives under tests/ci.
+  - "tests"
